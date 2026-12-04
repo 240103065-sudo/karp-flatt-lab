@@ -1,0 +1,26 @@
+Calibration probe: N=20000, 0.35s
+Calibration probe: N=200000, 3.40s
+Calibration probe: N=1468670, 26.14s
+Calibration: N=45516065, T1=777.35s (target [720, 900] s)
+Calibration completed: N=45516065; sweep workload N/4=11379016
+baseline p=1 trial=1: T1=190.51s sha=dec29a759703
+baseline p=1 trial=2: T1=190.78s sha=dec29a759703
+baseline p=1 trial=3: T1=191.02s sha=dec29a759703
+thread  p=2 trial=1: Tp=179.40s S=1.063 E=0.532 e=0.8808 sha=dec29a759703
+thread  p=2 trial=2: Tp=177.38s S=1.075 E=0.538 e=0.8597 sha=dec29a759703
+thread  p=2 trial=3: Tp=177.52s S=1.075 E=0.537 e=0.8611 sha=dec29a759703
+thread  p=4 trial=1: Tp=184.81s S=1.032 E=0.258 e=0.9584 sha=dec29a759703
+thread  p=4 trial=2: Tp=183.32s S=1.041 E=0.260 e=0.9479 sha=dec29a759703
+thread  p=4 trial=3: Tp=182.90s S=1.043 E=0.261 e=0.9450 sha=dec29a759703
+thread  p=8 trial=1: Tp=184.65s S=1.033 E=0.129 e=0.9633 sha=dec29a759703
+thread  p=8 trial=2: Tp=187.27s S=1.019 E=0.127 e=0.9791 sha=dec29a759703
+thread  p=8 trial=3: Tp=187.66s S=1.017 E=0.127 e=0.9814 sha=dec29a759703
+process p=2 trial=1: Tp=93.60s S=2.038 E=1.019 e=-0.0187 sha=dec29a759703
+process p=2 trial=2: Tp=94.65s S=2.015 E=1.008 e=-0.0077 sha=dec29a759703
+process p=2 trial=3: Tp=98.76s S=1.932 E=0.966 e=0.0354 sha=dec29a759703
+process p=4 trial=1: Tp=70.17s S=2.719 E=0.680 e=0.1571 sha=dec29a759703
+process p=4 trial=2: Tp=72.77s S=2.622 E=0.655 e=0.1753 sha=dec29a759703
+process p=4 trial=3: Tp=70.32s S=2.713 E=0.678 e=0.1582 sha=dec29a759703
+process p=8 trial=1: Tp=50.04s S=3.812 E=0.477 e=0.1569 sha=dec29a759703
+process p=8 trial=2: Tp=53.84s S=3.543 E=0.443 e=0.1797 sha=dec29a759703
+process p=8 trial=3: Tp=54.35s S=3.510 E=0.439 e=0.1827 sha=dec29a759703
