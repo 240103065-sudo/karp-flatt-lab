@@ -1,0 +1,19 @@
+Using Task 2 domain: N=3533254 cells, 500 steps
+p=1 trial=1: Tp=297.30s S=1.000 E=1.000 e=  -    barrier_wait=0.01s match_task2=True
+p=1 trial=2: Tp=297.38s S=1.000 E=1.000 e=  -    barrier_wait=0.01s match_task2=True
+p=1 trial=3: Tp=298.31s S=0.998 E=0.998 e=  -    barrier_wait=0.01s match_task2=True
+p=2 trial=1: Tp=164.40s S=1.811 E=0.905 e=0.1046 barrier_wait=0.92s match_task2=True
+p=2 trial=2: Tp=178.18s S=1.671 E=0.835 e=0.1972 barrier_wait=0.84s match_task2=True
+p=2 trial=3: Tp=175.83s S=1.693 E=0.846 e=0.1814 barrier_wait=0.80s match_task2=True
+p=4 trial=1: Tp=120.58s S=2.469 E=0.617 e=0.2068 barrier_wait=0.92s match_task2=True
+p=4 trial=2: Tp=120.98s S=2.460 E=0.615 e=0.2086 barrier_wait=0.97s match_task2=True
+p=4 trial=3: Tp=122.11s S=2.438 E=0.609 e=0.2137 barrier_wait=0.88s match_task2=True
+p=8 trial=1: Tp=92.63s S=3.214 E=0.402 e=0.2128 barrier_wait=3.97s match_task2=True
+p=8 trial=2: Tp=90.81s S=3.278 E=0.410 e=0.2058 barrier_wait=3.66s match_task2=True
+p=8 trial=3: Tp=91.15s S=3.266 E=0.408 e=0.2071 barrier_wait=3.52s match_task2=True
+
+e(p) comparison  Task 2 (Pool.map IPC)  vs  Task 3 (SharedMemory)
+  p=2:  e_ipc=0.1372   e_shm=0.1611
+  p=4:  e_ipc=0.2031   e_shm=0.2097
+  p=8:  e_ipc=0.2068   e_shm=0.2086
+All Task 3 hashes match Task 2: True
