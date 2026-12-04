@@ -1,0 +1,17 @@
+Calibration probe: N=2000, projected T1=0.2s
+Calibration probe: N=20000, projected T1=1.7s
+Calibration probe: N=200000, projected T1=18.4s
+Calibration probe: N=271172, projected T1=23.0s
+Calibration completed: N=3533254 cells, 500 steps
+p=1 trial=1: Tp=307.50s S=1.000 E=1.000 e=  -    sha=e769be0566df match=True
+p=1 trial=2: Tp=301.01s S=1.011 E=1.011 e=  -    sha=e769be0566df match=True
+p=1 trial=3: Tp=299.82s S=1.010 E=1.010 e=  -    sha=e769be0566df match=True
+p=2 trial=1: Tp=164.19s S=1.844 E=0.922 e=0.0846 sha=e769be0566df match=True
+p=2 trial=2: Tp=177.63s S=1.705 E=0.852 e=0.1733 sha=e769be0566df match=True
+p=2 trial=3: Tp=174.66s S=1.734 E=0.867 e=0.1537 sha=e769be0566df match=True
+p=4 trial=1: Tp=118.65s S=2.552 E=0.638 e=0.1892 sha=e769be0566df match=True
+p=4 trial=2: Tp=123.81s S=2.446 E=0.611 e=0.2119 sha=e769be0566df match=True
+p=4 trial=3: Tp=123.00s S=2.462 E=0.615 e=0.2083 sha=e769be0566df match=True
+p=8 trial=1: Tp=91.26s S=3.318 E=0.415 e=0.2016 sha=e769be0566df match=True
+p=8 trial=2: Tp=93.90s S=3.224 E=0.403 e=0.2116 sha=e769be0566df match=True
+p=8 trial=3: Tp=92.77s S=3.264 E=0.408 e=0.2073 sha=e769be0566df match=True
