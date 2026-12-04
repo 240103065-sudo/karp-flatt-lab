@@ -1,0 +1,14 @@
+Calibration probe: width=16, T1=0.77s
+Calibration probe: width=128, T1=5.83s
+Calibration probe: width=395, T1=17.95s
+Calibration completed: M=1024 rows x width=5280, max_iter=1500
+p=1 baseline: T1=251.00s sha=d08b2677c1a9
+p=2 static  chunksize= 512: Tp=239.93s S=1.046 E=0.523 e=0.9118 imbalance=1.91 match=True
+p=2 medium  chunksize=  64: Tp=143.32s S=1.751 E=0.876 e=0.1420 imbalance=1.11 match=True
+p=2 dynamic chunksize=   1: Tp=131.94s S=1.902 E=0.951 e=0.0513 imbalance=1.00 match=True
+p=4 static  chunksize= 256: Tp=176.40s S=1.423 E=0.356 e=0.6037 imbalance=2.50 match=True
+p=4 medium  chunksize=  32: Tp=108.12s S=2.321 E=0.580 e=0.2410 imbalance=1.15 match=True
+p=4 dynamic chunksize=   1: Tp=98.06s S=2.560 E=0.640 e=0.1876 imbalance=1.01 match=True
+p=8 static  chunksize= 128: Tp=120.68s S=2.080 E=0.260 e=0.4066 imbalance=2.81 match=True
+p=8 medium  chunksize=  16: Tp=73.88s S=3.398 E=0.425 e=0.1935 imbalance=1.17 match=True
+p=8 dynamic chunksize=   1: Tp=75.28s S=3.334 E=0.417 e=0.1999 imbalance=1.02 match=True
